@@ -1,0 +1,10 @@
+{
+  "id": "tv-vault",
+  "name": "TV-Vault",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Track your TV shows with TVDB integration.",
+  "author": "Djyp Forest Fortin",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

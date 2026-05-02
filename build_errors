@@ -1,0 +1,60 @@
+
+> tv-vault@1.0.0 build
+> tsc -noEmit -skipLibCheck && node esbuild.config.mjs production
+
+main.ts(12,8): error TS2792: Cannot find module 'obsidian'. Did you mean to set the 'moduleResolution' option to 'node', or to add aliases to the 'paths' option?
+main.ts(112,17): error TS2354: This syntax requires an imported helper but module 'tslib' cannot be found.
+main.ts(278,13): error TS2339: Property 'contentEl' does not exist on type 'SearchModal'.
+main.ts(319,18): error TS2339: Property 'close' does not exist on type 'SearchModal'.
+main.ts(330,59): error TS2571: Object is of type 'unknown'.
+main.ts(334,42): error TS7006: Parameter 'e' implicitly has an 'any' type.
+main.ts(346,10): error TS2339: Property 'contentEl' does not exist on type 'SearchModal'.
+main.ts(359,13): error TS2339: Property 'contentEl' does not exist on type 'ImportModal'.
+main.ts(383,12): error TS2339: Property 'close' does not exist on type 'ImportModal'.
+main.ts(388,10): error TS2339: Property 'contentEl' does not exist on type 'ImportModal'.
+main.ts(405,13): error TS2339: Property 'containerEl' does not exist on type 'TVVaultSettingTab'.
+main.ts(412,17): error TS7006: Parameter 'text' implicitly has an 'any' type.
+main.ts(416,28): error TS7006: Parameter 'value' implicitly has an 'any' type.
+main.ts(426,17): error TS7006: Parameter 'text' implicitly has an 'any' type.
+main.ts(430,28): error TS7006: Parameter 'value' implicitly has an 'any' type.
+main.ts(439,19): error TS7006: Parameter 'btn' implicitly has an 'any' type.
+main.ts(449,19): error TS7006: Parameter 'btn' implicitly has an 'any' type.
+main.ts(451,39): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(453,14): error TS2339: Property 'open' does not exist on type 'ImportModal'.
+main.ts(464,3): error TS2564: Property 'settings' has no initializer and is not definitely assigned in the constructor.
+main.ts(472,10): error TS2339: Property 'addSettingTab' does not exist on type 'TVVaultPlugin'.
+main.ts(472,51): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(475,10): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(480,10): error TS2339: Property 'addCommand' does not exist on type 'TVVaultPlugin'.
+main.ts(488,30): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(490,12): error TS2339: Property 'open' does not exist on type 'SearchModal'.
+main.ts(495,10): error TS2339: Property 'addCommand' does not exist on type 'TVVaultPlugin'.
+main.ts(498,23): error TS7006: Parameter 'checking' implicitly has an 'any' type.
+main.ts(499,27): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(510,10): error TS2339: Property 'addCommand' does not exist on type 'TVVaultPlugin'.
+main.ts(514,30): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(516,12): error TS2339: Property 'open' does not exist on type 'ImportModal'.
+main.ts(521,10): error TS2339: Property 'addCommand' does not exist on type 'TVVaultPlugin'.
+main.ts(611,17): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(612,20): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(615,16): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(624,31): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(625,18): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(628,30): error TS2571: Object is of type 'unknown'.
+main.ts(638,34): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(639,26): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(682,18): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(685,30): error TS2571: Object is of type 'unknown'.
+main.ts(698,37): error TS2571: Object is of type 'unknown'.
+main.ts(713,16): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(781,17): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(782,20): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(784,18): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(838,27): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(840,18): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(843,29): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(847,20): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(849,18): error TS2339: Property 'app' does not exist on type 'TVVaultPlugin'.
+main.ts(856,68): error TS2339: Property 'loadData' does not exist on type 'TVVaultPlugin'.
+main.ts(860,16): error TS2339: Property 'saveData' does not exist on type 'TVVaultPlugin'.
+tsconfig.json(12,25): error TS6046: Argument for '--moduleResolution' option must be: 'node', 'classic', 'node16', 'nodenext'.
